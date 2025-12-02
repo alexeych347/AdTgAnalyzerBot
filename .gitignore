@@ -1,0 +1,43 @@
+﻿# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Python кэш
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Файлы окружения
+.env
+.env.local
+
+# Данные пользователей
+data/user_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
+
+# Базы данных
+*.db
+*.sqlite3
+
+# Архивы
+*.zip
+*.tar.gz
+*.rar
+
+# Временные файлы
+*.tmp
+*.temp

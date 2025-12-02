@@ -1,0 +1,7 @@
+﻿campaign,date,spend,clicks,conversions,revenue
+Campaign A,2024-01-01,1000,500,25,5000
+Campaign A,2024-01-02,1100,550,28,5600
+Campaign B,2024-01-01,800,400,20,4000
+Campaign B,2024-01-02,850,425,22,4400
+Campaign C,2024-01-01,1200,600,30,6000
+Campaign C,2024-01-02,1300,650,33,6600
